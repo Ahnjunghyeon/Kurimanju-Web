@@ -9,7 +9,7 @@ export function GameControls({ draft }: { draft: boolean }) {
         <p id="taste-tip" hidden></p>
       </div>
       {draft && <>
-      <p id="tap-help" className="tap-help" hidden>버튼을 누르는 동안 따르고, 손을 떼면 멈춰요.</p>
+      <p id="tap-help" className="tap-help" hidden>가운데 레버를 아래로 내리면 맥주가 나오고, 위로 올리면 거품이 나와요.</p>
       <div id="tap-controls" className="tap-controls" role="group" aria-label="생맥주 따르기" aria-describedby="tap-help" hidden>
         <button type="button" id="beer-pour" className="tap-pour beer-pour" aria-pressed="false" disabled>맥주 따르기</button>
         <button type="button" id="lever" className="lever" aria-label="따르기 레버. 아래로 맥주, 위로 거품" disabled><span aria-hidden="true"></span></button>
