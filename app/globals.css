@@ -125,3 +125,46 @@ section{padding-bottom:max(15px,env(safe-area-inset-bottom))}
 }
 
 .game-root { display: contents; }
+
+.game-information { text-align: center; background: #fbf2dc; padding-bottom: env(safe-area-inset-bottom); }
+.game-information > button, .information-heading button {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 0;
+  background: transparent;
+  color: #6c5438;
+  font-size: .75rem;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.information-dialog {
+  width: min(calc(100% - 32px), 440px);
+  max-height: calc(100dvh - 32px);
+  border: 1px solid #b79969;
+  border-radius: 16px;
+  padding: 16px 20px;
+  background: #fff4dc;
+  color: #3c3024;
+  text-align: left;
+  overscroll-behavior: contain;
+}
+.information-dialog::backdrop { background: #18221b94; }
+.information-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.information-dialog h3 { margin: 14px 0 6px; font-size: 1rem; }
+.information-dialog p { font-size: .875rem; }
+
+.volume-setting {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 12px;
+  margin-block: 14px;
+}
+.volume-setting output { font-variant-numeric: tabular-nums; }
+.volume-setting input {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 36px;
+  margin: 0;
+  accent-color: #315345;
+}
